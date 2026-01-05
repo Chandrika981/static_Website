@@ -1,0 +1,395 @@
+*{
+    padding: 0%;
+    margin:0%;
+}
+.page{
+    width:100svw;
+    height:100svh;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+#p1{
+    background-color: pink;
+    background-image:url("public/background_page1.avif");
+
+}
+#p2{
+    background-color: rgb(249, 246, 248);
+}
+#p3{
+    background-color: rgb(252, 252, 251);
+}
+#p4{
+
+     background-image:url("public/man_image_page4.jpg") ;
+    background-repeat: no-repeat;
+    background-size: contain;
+    
+}
+.mobile{
+    width:40%;
+    height:10%;
+    top:5%;
+    left:60%;
+    position: relative;
+}
+h1{
+    font-family:'Times New Roman', Times, serif;
+    font-size:50px;
+
+}
+.parent{
+    width:30%;
+    height:50%;
+    top:9%;
+    left:66%;
+    position: relative;
+}
+.parent1{
+     width:100%;
+    height:50%;
+    position: relative;
+    display:flex;
+    gap:30px;
+}
+.child1{
+    width:50%;
+    height:90%;
+    background-color:white;
+    position: relative;
+    border:3px solid black;
+    border-radius: 25px;
+    box-shadow:rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+    cursor:pointer;
+}
+h4{
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+    text-align:center;
+}
+.child1:hover{
+    transform:scale(1.1);
+}
+.child2{
+    width:50%;
+    height:90%;
+    background-color:white;
+    position: relative;
+    border:3px solid black;
+    border-radius: 25px;
+    box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+    cursor:pointer;
+}
+.child2:hover{
+    transform:scale(1.1);
+}
+.parent2{
+     width:100%;
+    height:50%;
+    position: relative;
+    display:flex;
+    gap:30px;
+}
+.child3{
+    width:50%;
+    height:90%;
+    background-color:white;
+    position: relative;
+    border:3px solid black;
+    border-radius: 25px;
+    box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+    cursor:pointer;
+}
+.child3:hover{
+    transform:scale(1.1);
+}
+.child4{
+    width:50%;
+    height:90%;
+    background-color:white;
+    position: relative;
+    border:3px solid black;
+    border-radius: 25px;
+    box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+    cursor:pointer;
+}
+.child4:hover{
+    transform:scale(1.1);
+}
+
+.heading{
+    width:50%;
+    height:10%;
+    position: relative;
+    top:30px;
+    left:25%;
+}
+h1{
+    font-family:'Times New Roman', Times, serif;
+    font-size:300%;
+}
+.paragraph{
+    width:50%;
+    height:15%;
+    position: relative;
+    top:60px;
+    left:25%;
+}
+p{
+   font-family:'Courier New', Courier, monospace; 
+   color: black;
+}
+.pa{
+     width:50%;
+    height:50%;
+    background-color: rgb(252, 250, 251);
+    top:9%;
+    left:25%;
+    position: relative;
+}
+.page1{ 
+    width:100%;
+    height:50%;
+    background-color: rgb(250, 250, 250);
+    display:flex;
+    position: relative;
+    gap:20px;
+    cursor:pointer;
+
+}
+.pageA{
+    width:50%;
+    height:90%;
+    background-color: rgb(253, 253, 253);
+    position: relative;
+    border-radius: 15px;
+    border:2px solid black;
+    box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+
+}
+.pageA:hover{
+    transform: scale(1.1);
+}
+h5{
+    font-size:medium;
+    font-family: 'Times New Roman', Times, serif;
+    text-align:center;
+
+}
+p{
+    color:black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    position: relative;
+}
+.box1,.box2,.box3,.box4{
+    width:29px;
+    height:30px;
+    background-color: rgb(20, 18, 18);
+    display:flex;
+    position: relative;
+    top:15px;
+    left:5px;
+    border-radius: 45px;
+    background-image:url("public/icon_page2.png");
+    background-size:contain;
+    background-repeat: no-repeat;
+}
+.pageB{
+    width:50%;
+    height:90%;
+    background-color: rgb(251, 251, 249);
+    position: relative;
+    border-radius: 15px;
+    border:2px solid black;    
+}
+.pageB:hover{
+    transform: scale(1.1);
+}
+.page2{ 
+    width:100%;
+    height:50%;
+    background-color: rgb(251, 251, 251);
+    display:flex;
+    position: relative;
+    gap:20px;
+    cursor:pointer;
+
+}
+.pageC{
+    width:50%;
+    height:90%;
+    background-color: rgb(251, 251, 252);
+    position: relative;
+    border-radius: 15px;
+    border:2px solid black;
+    box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+}
+.pageC:hover{
+    transform: scale(1.1);
+}
+.pageD{
+    width:50%;
+    height:90%;
+    background-color: rgb(253, 252, 252);
+    position: relative;
+    border-radius: 15px;
+    border:2px solid black;
+    box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+}
+.pageD:hover{
+    transform: scale(1.1);
+}
+
+.info{
+    width:60%;
+    height:75%;
+    background-color: blue;
+    display: flex;
+    position:relative;
+    left:10%;
+    top:15%;
+    border-radius: 20px;
+}
+.why{
+    width:90%;
+    height:18%;
+    display: flex;
+    position:relative;
+    left:10%;
+    top:12%;
+    color: white;
+}
+.duis{
+    width:90%;
+    height:25%;
+    display: flex;
+    position:relative;
+    right:35%;
+    top:35%;
+    color: white;
+}
+.learn{
+    width:20%;
+    height: 10%;
+     background-color: blue;
+    display: flex;
+    position:relative;
+    right:78%;
+    top:70%;
+    border-radius: 40px;
+    justify-content: center;
+    align-items: center;
+    border:2px solid white;
+    font-weight: bold;
+        color: white;
+}
+.learn:hover{
+     transform: scale(1.1);
+}
+.image{
+   width:25%;
+    height: 75%;
+    background-image: url("public/girl_image_page3.jpg");
+    background-size:contain;
+    background-repeat: no-repeat;
+    display: flex;
+    position:relative;
+    left:60%;
+    bottom:55%;
+    border-radius: 20px;
+}
+h5{
+    font-size:200%;
+    font-family:'Times New Roman', Times, serif;
+}
+p{
+    font-size: 160%;
+    font-family: 'Times New Roman', Times, serif;
+}
+.about{
+    width:10%;
+    height: 5%;
+    position: relative;
+    left:55%;
+    top:5%;
+    font-size: 170%;
+}
+.build{
+    width:30%;
+    height:20%;
+    position: relative;
+    left:55%;
+    top:8%;
+    font-size: 300%;
+}
+.common{
+     width:40%;
+    height:19%;
+    position: relative;
+    left:55%;
+    top:10%;
+    font-size: large;
+}
+.bullet{
+     width:15%;
+    height:10%;
+    position: relative;
+    left:55%;
+    top:14%;
+    color: orange;
+}
+.read{
+    width:10%;
+    height:8%;
+    background-color: rgb(44, 84, 217);
+    position: relative;
+    left:55%;
+    top:20%;
+    border-radius: 30px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 40px;
+    border: 2px solid white;
+    cursor: pointer;
+}
+.read:hover{
+    transform: scale(1.1);
+}
+.free{
+    width:15%;
+    height:5%;
+    position: relative;
+    left:55%;
+    top:24%;
+}
+.call{
+    width:4%;
+    height:10%;
+    position: relative;
+    left:13%;
+    top:30%;
+    background-image: url("public/phone_icon_page4.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.contact{
+    width:10%;
+    height:5%;
+    background-color: rgb(61, 40, 198);
+    position: relative;
+    left:85%;
+    top:24%;
+    display: flex;
+    border-radius: 40px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 40px;
+    cursor: pointer;
+}
+.contact:hover{
+    transform: scale(1.1);
+}
